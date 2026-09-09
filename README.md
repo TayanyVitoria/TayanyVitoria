@@ -92,13 +92,13 @@ Me chamo Tayany Vitoria dos Santos Nunes sou natural de São Paulo e estudante d
 
 <br/>
 <br/>
+
+
 ### 📊 Estatísticas
 
-
- <p>
-  <img align="left" alt="GitHub Stats" height="200" style="padding-right: 10px;" src="https://github-readme-stats.vercel.app/api?username=TayanyVitoria&show_icons=true&theme=tokyonight" />
-  
-  <img align="left" alt="Top Langs" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TayanyVitoria&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=TayanyVitoria&show_icons=true&theme=tokyonight" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TayanyVitoria&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" height="170" alt="Top Langs" />
+</div>
 
 
