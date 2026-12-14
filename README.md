@@ -22,6 +22,12 @@ Me chamo Tayany Vitoria dos Santos Nunes sou natural de São Paulo e estudante d
     </a>
 </p>
 
+### 🎓 Formação
+
+- Técnico em Desenvolvimento de Sistemas — Etec Itaquera — concluído em 2026
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — Fatec Ferraz de Vasconcelos — cursando, indo para o 2º semestre
+
+
 ### 🤖 Linguagens e Tecnologias
 
 <img 
@@ -100,5 +106,4 @@ Me chamo Tayany Vitoria dos Santos Nunes sou natural de São Paulo e estudante d
   <img src="https://github-readme-stats.vercel.app/api?username=TayanyVitoria&show_icons=true&theme=tokyonight" height="170" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TayanyVitoria&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" height="170" alt="Top Langs" />
 </div>
-
 
